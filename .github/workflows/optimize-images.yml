@@ -2,8 +2,9 @@ name: Optimize product images
 
 on:
   push:
-    paths-ignore:
+    paths:
       - "public/**"
+      - ".github/workflows/optimize-images.yml"
   workflow_dispatch:
 
 permissions:
